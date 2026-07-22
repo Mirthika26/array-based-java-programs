@@ -6,9 +6,9 @@ Array-05.1
 
 Array-05.2
 
-Divisible-by-specifi...
+Divisible-by-specified-number
 
-Maximum element...
+Maximum element in subarray
 
 Queue 38
 
