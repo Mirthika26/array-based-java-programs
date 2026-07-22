@@ -14,6 +14,6 @@ Queue 38
 
 Replace-odd-even
 
-SUBARRAY SUM E...
+SUBARRAY SUM EQUALS K 7
 
 Stock span 12
