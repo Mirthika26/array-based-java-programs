@@ -17,3 +17,5 @@ Replace-odd-even
 SUBARRAY SUM EQUALS K 7
 
 Stock span 12
+
+Equilibrium index of an array
